@@ -1,0 +1,17 @@
+package ca.sheridancollege.olivarju.controllers;
+
+import java.util.List;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class GeoJsonLocation {
+	
+	private String type = "Point";
+    private List<Double> coordinates; // longitude, latitude
+
+}
